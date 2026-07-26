@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rang Kala - Indian Art Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Rang Kala</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-section text-center">
+    <div class="container">
+      <h1 class="display-4">Rang Kala</h1>
+      <p class="lead">A small online gallery celebrating the traditional art forms of India</p>
+      <a href="gallery.html" class="btn btn-maroon btn-lg mt-3">Explore the Gallery</a>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <div class="container my-5">
+    <h2 class="section-heading">About this Gallery</h2>
+    <p>
+      India has a rich history of folk and traditional painting styles, each one tied to a
+      particular region and community. This project is a small showcase of five such art
+      forms &mdash; Madhubani, Warli, Tanjore, Pattachitra and Kalamkari &mdash; built as part
+      of my MERN stack coursework. Every painting listed in the gallery links to its own page
+      with a picture, the artist/tradition behind it, the approximate period it comes from,
+      a short description, and a few similar pieces from the same category.
+    </p>
+  </div>
+
+  <!-- Featured preview -->
+  <div class="container mb-5">
+    <h2 class="section-heading">Featured Art Forms</h2>
+    <div class="row g-4">
+      <div class="col-md-4 col-sm-6">
+        <div class="card art-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Colorful%20Madhubani%20painting.jpg" alt="Madhubani painting">
+          <div class="card-body">
+            <h5 class="card-title">Madhubani</h5>
+            <p class="card-text">Bihar's iconic wall and cloth paintings, done with natural colours.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="card art-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Warli%20painting.jpg" alt="Warli painting">
+          <div class="card-body">
+            <h5 class="card-title">Warli</h5>
+            <p class="card-text">Tribal art from Maharashtra made of simple circles, triangles and squares.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="card art-card">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kalamkari%20painting.jpg" alt="Kalamkari painting">
+          <div class="card-body">
+            <h5 class="card-title">Kalamkari</h5>
+            <p class="card-text">Hand-painted and block-printed textile art from Andhra Pradesh.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <a href="gallery.html" class="btn btn-outline-dark">See all 5 art forms &rarr;</a>
+    </div>
+  </div>
+
+  <footer class="text-center">
+    <div class="container">
+      <p class="mb-0">Rang Kala &mdash; MERN Stack Assignment 1 &middot; Made with HTML, CSS &amp; Bootstrap</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
